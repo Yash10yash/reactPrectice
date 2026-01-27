@@ -2,3 +2,31 @@ body{
     background-color:black;
     color: white    ;
 }
+#dad {
+    border: 2px solid rgb(246, 245, 245);
+   padding-bottom: 20px;
+    margin-left: 550px;
+    text-align: center;
+    background-color: rgb(159, 98, 216);
+    border-radius: 10px;
+    height: 100px;
+    width: 300px;
+     margin-top: 250px;
+}
+#dad #Child1{
+color: yellow;
+}
+#Chacha {
+    border: 2px solid rgb(246, 245, 245);
+   padding-bottom: 20px;
+    margin-left: 550px;
+    text-align: center;
+    background-color: rgb(159, 98, 216);
+    border-radius: 10px;
+    height: 100px;
+    width: 300px;
+    margin-top: 50px;
+}
+#Chacha #Child1{
+color: yellow;
+}
